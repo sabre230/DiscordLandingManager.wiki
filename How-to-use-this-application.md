@@ -1,4 +1,5 @@
-# How to use DLM (Short and crappy version)
+Here's the short and crappy version. A better, more detailed version is in the pipeline.
+
 
 config.xml
 Give your bot the token from the discord dev website
