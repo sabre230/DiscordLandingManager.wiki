@@ -2,7 +2,7 @@ Here's the short and crappy version. A better, more detailed version is in the p
 
 
 ### config.xml
-* Give your bot the token from the discord dev website
+* Give your bot the token from the [Discord Developer Portal](https://discord.com/developers/applications/)
 * Set the Guild (Server) ID
 * Set the Channel ID, it must be a text channel
 
